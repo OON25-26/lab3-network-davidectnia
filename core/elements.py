@@ -170,7 +170,7 @@ class Network:
                 # evaluate distance to print it on the plot and place it in the middle point
                 distance = math.sqrt(math.dist(nodestart.position,nodefinish.position))
                 middlex, middley = (nodefinish.position[0] + nodestart.position[0]) / 2, (
-                            nodefinish.position[1] + nodestart.position[1]) / 2
+                        nodefinish.position[1] + nodestart.position[1]) / 2
 
                 plt.text(middlex, middley, "{:.1f}".format(distance), fontsize=10, ha='center', va='bottom', color='r')
                 plt.text(nodestart.position[0], nodestart.position[1], nodestart.label, fontsize=15, ha='right',
@@ -180,5 +180,6 @@ class Network:
         plt.xlabel('X-position')
         plt.ylabel('Y-position')
         plt.title('Network Topology')
+        
+        plt.savefig('./results/network.png', dpi=100)
         plt.show()
-        plt.savefig('./results/network.png')
