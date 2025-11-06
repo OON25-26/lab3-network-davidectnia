@@ -180,5 +180,5 @@ class Network:
         plt.xlabel('X-position')
         plt.ylabel('Y-position')
         plt.title('Network Topology')
-        #plt.show()
-        #plt.savefig('./results/network.png')
+        plt.show()
+        plt.savefig('./results/network.png')
